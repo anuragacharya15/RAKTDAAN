@@ -132,7 +132,8 @@ Convex Backend
 Database & Server Functions
   ↓
 Real-time Data Updates
-
+```
+---
 Additional services such as Firebase are used for authentication and storage-related functionality.
 
 The frontend communicates with the backend to perform operations such as donor management, hospital management, blood requests, verification, and other application workflows.
@@ -179,7 +180,7 @@ RAKTDAAN/
 ├── netlify.toml
 ├── vite.config.ts
 └── package.json
-🔧 Important Backend Modules
+## 🔧 Important Backend Modules
 
 The Convex backend contains modules responsible for different application operations.
 
@@ -267,6 +268,7 @@ Git
 Convex CLI
 Firebase CLI (if required for the configured services)
 Clone the Repository
+
 git clone https://github.com/anuragacharya15/RAKTDAAN.git
 cd RAKTDAAN
 Install Dependencies
