@@ -141,6 +141,7 @@ The frontend communicates with the backend to perform operations such as donor m
 ---
 
 ## 📁 Project Structure
+```text
 RAKTDAAN/
 ├── public/
 │   └── Static assets and images
@@ -180,6 +181,7 @@ RAKTDAAN/
 ├── netlify.toml
 ├── vite.config.ts
 └── package.json
+```
 ## 🔧 Important Backend Modules
 
 The Convex backend contains modules responsible for different application operations.
