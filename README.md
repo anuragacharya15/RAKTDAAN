@@ -137,6 +137,8 @@ Additional services such as Firebase are used for authentication and storage-rel
 
 The frontend communicates with the backend to perform operations such as donor management, hospital management, blood requests, verification, and other application workflows.
 
+---
+
 ## 📁 Project Structure
 RAKTDAAN/
 ├── public/
@@ -181,29 +183,43 @@ RAKTDAAN/
 
 The Convex backend contains modules responsible for different application operations.
 
+---
+
 ### User & Authentication
 
 Handles user-related information and authentication workflows.
+
+---
 
 ## Donor Management
 
 Responsible for donor information, availability, donation-related data, and donor operations.
 
+---
+
 ## Hospital Management
 
 Handles hospital registration, verification, blood requirements, and hospital-related operations.
+
+---
 
 ## SOS Requests
 
 Manages emergency blood requests and the associated donor response workflow.
 
+---
+
 ## Team Management
 
 Provides administrative team management and role-based access functionality.
 
+---
+
 ## File Storage
 
 Handles document and image upload functionality used by the application.
+
+---
 
 ## 📊 Data Management
 
@@ -223,6 +239,8 @@ Uploaded files
 
 The backend functions are organized according to these different responsibilities to keep the application modular and maintainable.
 
+---
+
 ## 🔐 Security
 The application includes several security-oriented features:
 Authentication
@@ -235,6 +253,8 @@ Controlled file uploads
 Environment variables for sensitive configuration
 
 Sensitive configuration values should be stored in environment variables rather than directly inside the source code.
+
+---
 
 ## 🚀 Getting Started
 Prerequisites
@@ -266,12 +286,16 @@ The application will be available at:
 
 http://localhost:5173
 
+---
+
 ## 📜 Available Scripts
 npm run dev
 npm run build
 npm run lint
 
 Additional scripts configured in the project can be used for frontend/backend development and deployment workflows.
+
+---
 
 ## 🌐 Deployment
 
@@ -285,6 +309,8 @@ for deployment configuration.
 
 For local development, environment variables and the required backend services must be configured before running the application.
 
+---
+
 ## 🔮 Future Improvements
 Potential improvements for the platform include:
 Advanced donor recommendation
@@ -296,6 +322,8 @@ More detailed hospital inventory management
 Enhanced notification preferences
 Improved accessibility
 Automated testing and monitoring
+
+---
 
 ## 📌 Project Highlights
 Real-time blood donation workflows
@@ -309,10 +337,14 @@ Convex-powered backend
 Firebase integration
 Modular and reusable component architecture
 
+---
+
 ## 👨‍💻 Author
 Anurag Acharya
 GitHub: https://github.com/anuragacharya15
 LinkedIn: https://www.linkedin.com/in/anurag-acharya-b93485286/
+
+---
 
 ## 📄 License
 This project is available for educational and portfolio purposes.
